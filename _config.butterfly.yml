@@ -1,0 +1,100 @@
+# --------------------------------------
+# 导航栏设置
+# --------------------------------------
+nav:
+  logo: # 可以放 logo 图片链接
+  display_title: true
+  fixed: false
+
+menu:
+  首页: / || fas fa-home
+  归档: /archives/ || fas fa-archive
+  标签: /tags/ || fas fa-tags
+  分类: /categories/ || fas fa-folder-open
+  关于: /about/ || fas fa-user
+
+# --------------------------------------
+# 代码块 - 安全博客核心
+# --------------------------------------
+code_blocks:
+  theme: darker        # 深色代码主题,适合安全博客
+  macStyle: true       # Mac风格标题栏
+  copy: true           # 复制按钮
+  language: true       # 显示语言标签
+  shrink: false
+  height_limit: false
+  word_wrap: true      # 长代码自动换行
+
+# --------------------------------------
+# 社交链接 (改成你自己的)
+# --------------------------------------
+social:
+  # fab fa-github: https://github.com/你的用户名 || Github
+  # fas fa-envelope: mailto:你的邮箱 || Email
+
+# --------------------------------------
+# 头像和图标
+# --------------------------------------
+avatar:
+  img: /img/avatar.png
+  effect: false
+
+# --------------------------------------
+# 文章设置
+# --------------------------------------
+post_meta:
+  page:
+    date_type: created
+    date_format: YYYY-MM-DD
+    categories: true
+    tags: true
+
+# 文章版权
+post_copyright:
+  enable: true
+  license: CC BY-NC-SA 4.0
+
+# --------------------------------------
+# 侧边栏
+# --------------------------------------
+aside:
+  enable: true
+  hide: false
+  button: true
+  card_author:
+    enable: true
+    description: 网络安全学习笔记
+  card_announcement:
+    enable: true
+    content: Hi~ 欢迎来到我的安全学习博客！
+
+# 字数统计
+wordcount:
+  enable: true
+  post_wordcount: true
+  min2read: true
+
+# --------------------------------------
+# 评论 (先用 Giscus, 免费)
+# --------------------------------------
+comments:
+  use: false  # 等部署后再配置
+  text: true
+  lazyload: true
+
+# --------------------------------------
+# 页脚
+# --------------------------------------
+footer:
+  owner:
+    enable: true
+    since: 2026
+  copyright: true
+  custom_text:
+
+# --------------------------------------
+# 搜索
+# --------------------------------------
+local_search:
+  enable: true
+  preload: false

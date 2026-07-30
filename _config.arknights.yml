@@ -1,0 +1,33 @@
+# 颜色模式：锁定暗色
+color: dark-only
+
+# 导航栏
+menu:
+  Home: ""
+  Archives: archives/
+  Categories: categories/
+  Tags: tags/
+  Series: series/
+  Friends: friends/
+  About: about/
+  RSS: atom.xml
+
+# 侧边栏
+aside:
+  logo: /img/logo.svg
+
+# 文章设置
+post:
+  code_fold: 15
+
+# 关闭 canvas 粒子动画（省性能）
+canvas_dust: false
+
+# 关闭 PJAX（减少 JS 加载）
+pjax:
+  enable: false
+
+# 背景音乐（关闭）
+bgm:
+  enable: false
+
